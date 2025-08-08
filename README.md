@@ -30,7 +30,7 @@
 ---
 
 ### 🌟 Little things about me
-- 🖥️ I know such language programs as **HTML**, **CSS**, **Python**, **PHP**, **MySQL**.
+- 🖥️ I know such language programs as **HTML**, **CSS**, **Python**, **PHP**, **MySQL**, **Vue3**.
 - 📖 Having opened and actively selected frameworks: **Bootstrap**, **Flask**, **FastAPI**.
 - 🚀 I will gradually improve my skills in programming and design.
 - 📊 I love working with data, creating APIs and developing automated systems.
