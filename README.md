@@ -44,13 +44,14 @@
   <tr>
     <td><b>⚡ Backend</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=py,flask,fastapi,php&theme=dark" alt="Backend" />
+      <img src="https://skillicons.dev/icons?i=py,go,flask,fastapi,php&theme=dark" alt="Backend" />
     </td>
   </tr>
   <tr>
     <td><b>🗄️ Database</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="Database" />
+      <img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="MySQL" />
+      <img src="https://cdn.simpleicons.org/clickhouse/FFCC01" width="48" height="48" alt="ClickHouse" />
     </td>
   </tr>
   <tr>
@@ -63,29 +64,12 @@
 
 <br/>
 
-<!-- ═══════════════════════════ FOCUS ═══════════════════════════ -->
-## 🎯 What I'm into right now
-
-| | |
-|---|---|
-| 🔭 **Building** | APIs, client interfaces and automation tools |
-| 🌱 **Improving** | Programming skills, UI design and code quality |
-| 🤝 **Looking for** | Interesting projects and people to build them with |
-| 📺 **Streaming** | Games and programming content on [Twitch](https://www.twitch.tv/kompromizz) |
-
-<br/>
-
 <!-- ═══════════════════════════ STATS ═══════════════════════════ -->
 ## 📈 GitHub stats
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=illussioon&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=06B6D4&ring_color=7C3AED" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=illussioon&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&langs_count=8" alt="Top languages" />
-
 <img src="https://streak-stats.demolab.com?user=illussioon&theme=tokyonight&hide_border=true&background=0D1117&ring=7C3AED&fire=06B6D4&currStreakLabel=A78BFA" alt="GitHub streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=illussioon&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=A78BFA&line=7C3AED&point=06B6D4&area=true&area_color=7C3AED" alt="Contribution graph" width="100%" />
 
 </div>
 
